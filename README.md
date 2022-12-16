@@ -17,7 +17,6 @@ Docker Jenkins slave image for OMERO devspace.
 
         USER_ID
         JAVAVER
-        EXE4J_VERSION
         JENKINS_SWARM_VERSION
 
 2. To run container
