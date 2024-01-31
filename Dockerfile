@@ -21,7 +21,7 @@ RUN bash $OMERO_INSTALL/step01_centos7_init.sh
 RUN bash $OMERO_INSTALL/step01_centos_java_deps.sh
 
 
-ARG JENKINS_SWARM_VERSION=${JENKINS_SWARM_VERSION:-3.29}
+ARG JENKINS_SWARM_VERSION=${JENKINS_SWARM_VERSION:-3.44}
 
 USER omero
 RUN curl --create-dirs -sSLo /tmp/swarm-client-$JENKINS_SWARM_VERSION.jar https://repo.jenkins-ci.org/releases/org/jenkins-ci/plugins/swarm-client/$JENKINS_SWARM_VERSION/swarm-client-$JENKINS_SWARM_VERSION.jar
