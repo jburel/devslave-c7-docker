@@ -41,7 +41,7 @@ docker inspect -f {{.State.Running}} devslave
 
 SLAVE_ADDR=`docker inspect --format '{{ .NetworkSettings.IPAddress }}' devslave`
 
-name$(docker logs jenkins)
+name$=(docker logs jenkins)
 echo $name
 d=10
 while ! docker logs jenkins 2>&1 | grep "from /${SLAVE_ADDR}"
